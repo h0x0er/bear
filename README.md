@@ -22,4 +22,4 @@ The local `layouts/partials/nav.html` keeps the single-language navigation compa
 
 ## Deploy to GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` builds and deploys on pushes to `main` (or via manual workflow dispatch). Create the GitHub repository as `h0x0er/bear`, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**, then push this repo to `main`. The configured site URL is `https://h0x0er.github.io/bear/`.
+The workflow in `.github/workflows/deploy.yml` builds and deploys on pushes to `main` (or via manual workflow dispatch). Create the GitHub repository as `h0x0er/bear` and push this repo to `main`. The workflow enables GitHub Pages with the Actions source on its first run. The configured site URL is `https://h0x0er.github.io/bear/`.
