@@ -1,0 +1,27 @@
+baseURL = "https://h0x0er.github.io/bear/"
+theme = "hugo-bearcub"
+title = "Jatin Kumar"
+copyright = "© Jatin Kumar"
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+
+[languages.en]
+  title = "Jatin Kumar"
+  label = "English"
+  locale = "en-US"
+
+[markup.highlight]
+  lineNos = true
+  lineNumbersInTable = false
+  noClasses = false
+
+[params]
+  description = "Notes, experiments, and writing by Jatin Kumar."
+  title = "Jatin Kumar"
+  dateFormat = "2006-01-02"
+  themeStyle = "original"
+  generateSocialCard = false
+  madeWith = "Made with [Bear Cub](https://github.com/clente/hugo-bearcub)"
+
+[params.author]
+  name = "Jatin Kumar"
