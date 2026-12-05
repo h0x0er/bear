@@ -1,12 +1,12 @@
 baseURL = "https://h0x0er.github.io/bear/"
 theme = "hugo-bearcub"
-title = "Jatin Kumar"
+title = "Jatin"
 copyright = "© Jatin Kumar"
 defaultContentLanguage = "en"
 enableRobotsTXT = true
 
 [languages.en]
-  title = "Jatin Kumar"
+  title = "Jatin"
   label = "English"
   locale = "en-US"
 
@@ -17,7 +17,7 @@ enableRobotsTXT = true
 
 [params]
   description = "Notes, experiments, and writing by Jatin Kumar."
-  title = "Jatin Kumar"
+  title = "Jatin"
   dateFormat = "2006-01-02"
   themeStyle = "original"
   generateSocialCard = false
